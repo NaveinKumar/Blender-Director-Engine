@@ -1,0 +1,16 @@
+{
+  "timeline": [
+    {
+      "frame": 1,
+      "command": "move",
+      "object": "Cube",
+      "location": [0, 0, 0]
+    },
+    {
+      "frame": 60,
+      "command": "move",
+      "object": "Cube",
+      "location": [4, 0, 0]
+    }
+  ]
+}
